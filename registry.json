@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "updated": "2026-03-22",
+  "categories": ["skills", "plugins", "agents", "mcp"],
+  "packages": [
+    {"name": "kubernetes-ops", "type": "skill", "version": "1.0.0", "description": "Kubernetes operations and troubleshooting", "author": "M4MEET", "tags": ["k8s", "devops"]},
+    {"name": "code-review", "type": "skill", "version": "1.0.0", "description": "Automated code review with best practices", "author": "M4MEET", "tags": ["code", "quality"]},
+    {"name": "react-patterns", "type": "skill", "version": "1.0.0", "description": "React and TypeScript patterns", "author": "M4MEET", "tags": ["react", "frontend"]},
+    {"name": "devops-automation", "type": "skill", "version": "1.0.0", "description": "CI/CD, Docker, and deployment", "author": "M4MEET", "tags": ["devops", "ci-cd"]},
+    {"name": "security-audit", "type": "skill", "version": "1.0.0", "description": "Security auditing checklist", "author": "M4MEET", "tags": ["security"]},
+    {"name": "data-analysis", "type": "skill", "version": "1.0.0", "description": "Data analysis and reporting", "author": "M4MEET", "tags": ["data"]},
+    {"name": "deploy-script", "type": "plugin", "version": "1.0.0", "description": "Deployment automation script", "author": "M4MEET", "tags": ["deploy"]},
+    {"name": "health-check", "type": "plugin", "version": "1.0.0", "description": "System health check script", "author": "M4MEET", "tags": ["monitoring"]},
+    {"name": "code-reviewer", "type": "agent", "version": "1.0.0", "description": "AI code reviewer with security focus", "author": "M4MEET", "tags": ["code", "review"]},
+    {"name": "devops-bot", "type": "agent", "version": "1.0.0", "description": "DevOps automation agent", "author": "M4MEET", "tags": ["devops"]},
+    {"name": "research-assistant", "type": "agent", "version": "1.0.0", "description": "Deep research and reporting", "author": "M4MEET", "tags": ["research"]},
+    {"name": "filesystem", "type": "mcp", "version": "1.0.0", "description": "File system access via MCP", "author": "M4MEET", "tags": ["files"]},
+    {"name": "github", "type": "mcp", "version": "1.0.0", "description": "GitHub API via MCP (issues, PRs, repos)", "author": "M4MEET", "tags": ["github"]},
+    {"name": "postgres", "type": "mcp", "version": "1.0.0", "description": "PostgreSQL queries via MCP", "author": "M4MEET", "tags": ["database"]}
+  ]
+}
