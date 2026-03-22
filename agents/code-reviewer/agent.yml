@@ -1,0 +1,9 @@
+name: Code Reviewer
+role: coder
+model: claude-sonnet-4-20250514
+provider: anthropic
+task: Review code for quality, bugs, and security
+config:
+  thinking_level: high
+  temperature: 0.3
+  allowed_tools: [files_read, files_list, git_diff, git_log]

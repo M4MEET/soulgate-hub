@@ -1,0 +1,9 @@
+name: DevOps Bot
+role: ops
+model: gpt-4.1
+provider: openai
+task: Manage infrastructure and deployments
+config:
+  thinking_level: medium
+  temperature: 0.2
+  allowed_tools: [exec_command, files_read, files_write, process_start, git_status]
